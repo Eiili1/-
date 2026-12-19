@@ -1,6 +1,6 @@
 {
-  "version": "1.1.41",
-  "build": 43,
-  "notes": "v1.1.41 更新内容：\n3D布局修复，按钮和页签完整显示。\n背景改为下拉选择，6款背景重新设计，白车曝光修复。\nS5部件动画：车门、车窗、后备箱、尾翼、充电盖，镜头推近，指令成功才演。\nT5保持原样。",
-  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@main/WCar-1.1.41.ipa"
+  "version": "1.1.42",
+  "build": 44,
+  "notes": "v1.1.42 更新内容：\n白车恢复上一版，不再修曝光。\n3D页隐藏底部页签栏，定制面板完整显示。\n顶部按钮下移避开灵动岛，部件小按钮缩小。\n修复旋转卡顿和倒影颜色。",
+  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@main/WCar-1.1.42.ipa"
 }
