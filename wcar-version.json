@@ -1,6 +1,6 @@
 {
-  "version": "1.1.47",
-  "build": 49,
-  "notes": "v1.1.47 更新内容：\n车模拉伸修复：3D 车模比例恢复正常。\n按钮布局修复（顶部排下移避灵动岛、四页签全显、页签栏不压面板）。\n背景切换改下拉选择：点背景按钮往下出选项列表，滑动点选。",
-  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@main/WCar-1.1.47.ipa"
+  "version": "1.1.48",
+  "build": 50,
+  "notes": "v1.1.48 更新内容：\n回 v1.1.35 基线：车模拉伸问题排查，代码与 35 版一致（只改版本号）。",
+  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@main/WCar-1.1.48.ipa"
 }
