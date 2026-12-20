@@ -1,6 +1,6 @@
 {
-  "version": "1.1.50",
-  "build": 52,
-  "notes": "v1.1.50 更新内容：\n旋转缩放修复。",
-  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@main/WCar-1.1.50.ipa"
+  "version": "1.1.51",
+  "build": 53,
+  "notes": "v1.1.51 更新内容：\n旋转轴修复，前车灯双放散光束。",
+  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@main/WCar-1.1.51.ipa"
 }
