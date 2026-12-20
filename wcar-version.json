@@ -1,6 +1,6 @@
 {
-  "version": "1.1.61",
-  "build": 63,
-  "notes": "v1.1.61 更新内容：\n自选图恢复小组件完整。",
-  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@8700b85/WCar-1.1.61.ipa"
+  "version": "1.3.9",
+  "build": 121,
+  "notes": "3D车模：换色/彩绘/车灯开关，实车开门降窗车模跟随；小组件：新增5款样式，模块可自定义位置大小，车图可放大；充电页：竖线光帘+五段光影，S5/T5车图，百分比倒影；空调页整页动画，行程地图修复，后备箱开关修复。",
+  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@15a98b7/WCar-1.3.9.ipa"
 }
