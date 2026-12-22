@@ -1,6 +1,6 @@
 {
-  "version": "1.5.56",
-  "build": 190,
-  "notes": "空调页全新座舱版，右上角可切经典版。\n空调同步修复，手动开空调刷新显示真值。\n新增预约备车（快捷指令自动化定点备车）。\n新增预唤醒开关（默认关）。\n小组件单独解锁/上锁按钮。",
-  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@286daf9/WCar-1.5.56.ipa"
+  "version": "1.5.57",
+  "build": 191,
+  "notes": "授权加固，含v1.5.56全部更新：空调座舱新版可切经典、空调同步修复、预约备车、预唤醒开关、小组件单独解锁/上锁。",
+  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@8dc4c4f/WCar-1.5.57.ipa"
 }
