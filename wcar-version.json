@@ -1,6 +1,12 @@
 {
-  "version": "1.5.57",
-  "build": 191,
-  "notes": "授权加固，含v1.5.56全部更新：空调座舱新版可切经典、空调同步修复、预约备车、预唤醒开关、小组件单独解锁/上锁。",
-  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@8dc4c4f/WCar-1.5.57.ipa"
+  "version": "1.5.62",
+  "build": 196,
+  "notes": "座椅方向盘云端同步、空调滚轮更顺滑、倒影对齐、小组件位置放开可重叠超出。",
+  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@63824c6/WCar-1.5.62.ipa"
 }
+
+
+
+
+
+
