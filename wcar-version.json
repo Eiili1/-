@@ -1,12 +1,1 @@
-{
-  "version": "1.5.62",
-  "build": 196,
-  "notes": "座椅方向盘云端同步、空调滚轮更顺滑、倒影对齐、小组件位置放开可重叠超出。",
-  "url": "https://cdn.jsdelivr.net/gh/Eiili1/-@63824c6/WCar-1.5.62.ipa"
-}
-
-
-
-
-
-
+{"build":200,"notes":"登录页加作者联系方式、3D车模发白修回、小组件点车图可打开、预唤醒不堵手动解锁。","url":"https://cdn.jsdelivr.net/gh/Eiili1/-@849357a/WCar-1.5.66.ipa","version":"1.5.66"}
